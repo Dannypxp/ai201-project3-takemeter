@@ -1,0 +1,13 @@
+{
+  "baseline_accuracy": 0.8667,
+  "finetuned_accuracy": 0.5667,
+  "improvement": -0.3,
+  "test_set_size": 30,
+  "label_map": {
+    "knowledgeable": 0,
+    "meme": 1,
+    "off-topic": 2,
+    "larp": 3
+  },
+  "model": "distilbert-base-uncased"
+}
